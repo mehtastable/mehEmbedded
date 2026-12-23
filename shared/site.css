@@ -1,0 +1,3 @@
+/* meh.Embedded: electronics and hardware use the lime accent. */
+:root, [data-aether-theme="midnight"], [data-aether-theme="obsidian"] { --ml-accent: var(--aether-accent-lime-dark); }
+[data-scheme="light"], [data-atmosphere-theme="daylight"], [data-atmosphere-theme="solar"] { --ml-accent: var(--aether-accent-lime-light); }
